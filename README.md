@@ -1,5 +1,5 @@
 # Recurrent Neural Networks vs Transformers for Time Series Prediction
-This problem statement requires implementing and comparing two approaches for time series forecasting:
+This problem statement requires implementing and comparing Delhi's Weather Prediction using 
 1. LSTM or GRU
 2. Transformer
 
